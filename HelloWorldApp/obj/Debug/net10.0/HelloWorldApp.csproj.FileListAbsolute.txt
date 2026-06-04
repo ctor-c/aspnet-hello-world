@@ -28,4 +28,4 @@
 /workspaces/aspnet-hello-world/HelloWorldApp/obj/Debug/net10.0/HelloWorldApp.genruntimeconfig.cache
 /workspaces/aspnet-hello-world/HelloWorldApp/obj/Debug/net10.0/ref/HelloWorldApp.dll
 /workspaces/aspnet-hello-world/HelloWorldApp/bin/Debug/net10.0/HelloWorldApp.staticwebassets.runtime.json
-/workspaces/aspnet-hello-world/HelloWorldApp/obj/Debug/net10.0/compressed/oztlqp4t5l-{0}-t98qjzl08w-t98qjzl08w.gz
+/workspaces/aspnet-hello-world/HelloWorldApp/obj/Debug/net10.0/compressed/oztlqp4t5l-{0}-infdcpbtjc-infdcpbtjc.gz
